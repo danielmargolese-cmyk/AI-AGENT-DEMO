@@ -1,0 +1,7 @@
+name = "ai-agent-demo"
+pages_build_output_dir = "public"
+compatibility_date = "2026-06-29"
+
+[[kv_namespaces]]
+binding = "RATE_KV"
+id = "a5570ad9554e40d2b6fad7def3b99789"
