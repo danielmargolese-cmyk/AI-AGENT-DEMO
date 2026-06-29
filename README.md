@@ -4,7 +4,7 @@ An AI agent that researches any company and writes a sourced competitive teardow
 
 ## Live demo
 
-**[Try it live →](PLACEHOLDER_LIVE_URL)** · **[30s demo video](PLACEHOLDER_LOOM_URL)**
+**[Try it live →](https://ai-agent-demo-1et.pages.dev)** · **[30s demo video](PLACEHOLDER_LOOM_URL)**
 
 ![screenshot](docs/screenshot.png)
 
@@ -74,4 +74,4 @@ This is a public demo that spends real money per run. Recommended guards:
 
 ## Built by
 
-Daniel Margolese — [Get in touch](mailto:PLACEHOLDER_EMAIL) · [GitHub](PLACEHOLDER_GITHUB_URL)
+Daniel Margolese — [Get in touch](mailto:danielmargolese@gmail.com) · [GitHub](https://github.com/danielmargolese-cmyk/AI-AGENT-DEMO)
