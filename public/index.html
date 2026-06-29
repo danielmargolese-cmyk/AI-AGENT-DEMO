@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Competitor Teardown</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Competitor Teardown</h1>
+        <p class="subtitle">Drop in a company. Get a sourced brief in 30 seconds.</p>
+        <p class="tagline">
+          An AI agent that researches any company and writes a sourced
+          competitive teardown — strengths, weaknesses, pricing gaps, and where
+          you can beat them.
+        </p>
+      </header>
+
+      <div class="row">
+        <input
+          id="topic"
+          type="text"
+          placeholder="Linear, or linear.app"
+          aria-label="Company name or URL"
+          autocomplete="off"
+        />
+        <button id="go">Run teardown</button>
+      </div>
+
+      <button type="button" id="demo-btn" class="demo-btn">
+        ▶ Watch it build a Vercel teardown
+      </button>
+
+      <div class="examples" id="examples">
+        <span class="try-label">Try:</span>
+        <span class="example-chip">Notion</span>
+        <span class="example-chip">Figma</span>
+        <span class="example-chip">Vercel</span>
+      </div>
+
+      <ol id="steps" class="steps" hidden>
+        <li class="step pending" data-step="1">
+          <span class="indicator"></span>
+          <span class="label">Mapping the company</span>
+        </li>
+        <li class="step pending" data-step="2">
+          <span class="indicator"></span>
+          <span class="label">Searching the web</span>
+        </li>
+        <li class="step pending" data-step="3">
+          <span class="indicator"></span>
+          <span class="label">Writing the brief</span>
+        </li>
+      </ol>
+
+      <section
+        id="queries"
+        class="queries"
+        hidden
+        aria-label="Generated queries"
+      ></section>
+
+      <section id="result" class="result" hidden>
+        <div id="report-head" hidden>
+          <div class="eyebrow">Competitor teardown</div>
+          <h1 class="report-title" id="report-company"></h1>
+          <hr class="report-rule" />
+        </div>
+        <div id="brief"></div>
+        <div id="meta" class="meta"></div>
+        <div id="sources" class="sources"></div>
+      </section>
+
+      <button id="download" hidden>Download as Markdown</button>
+
+      <div id="error" class="error" hidden></div>
+
+      <footer id="site-footer" class="site-footer">
+        <span>Built by Daniel Margolese</span>
+        <span class="footer-links">
+          <a href="mailto:danielmargolese@gmail.com">Get in touch</a>
+          <a href="PLACEHOLDER_GITHUB_URL">Source on GitHub</a>
+        </span>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
