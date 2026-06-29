@@ -426,6 +426,32 @@
     });
   }
 
+  // Footer: copy the contact email to the clipboard (scoped to #copy-email only).
+  var copyEmail = document.getElementById("copy-email");
+  if (copyEmail) {
+    var EMAIL = "danielmargolese@gmail.com";
+    var copyTimer = null;
+    copyEmail.addEventListener("click", async function () {
+      try {
+        await navigator.clipboard.writeText(EMAIL);
+      } catch (e) {
+        // Fallback: select the button text so the user can copy manually.
+        try {
+          var range = document.createRange();
+          range.selectNodeContents(copyEmail);
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+        } catch (e2) {}
+      }
+      copyEmail.textContent = "Copied!";
+      if (copyTimer) clearTimeout(copyTimer);
+      copyTimer = setTimeout(function () {
+        copyEmail.textContent = EMAIL;
+      }, 1500);
+    });
+  }
+
   var exampleChips = document.querySelectorAll(".example-chip");
   for (var c = 0; c < exampleChips.length; c++) {
     (function (chip) {

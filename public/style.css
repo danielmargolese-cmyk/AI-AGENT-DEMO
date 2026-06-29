@@ -457,6 +457,24 @@ h2 {
   text-decoration: underline;
 }
 
+/* Copy-email control — reads as a footer link, not a button */
+#copy-email {
+  width: auto;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: var(--accent);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+#copy-email:hover {
+  text-decoration: underline;
+}
+
 /* Mobile */
 @media (max-width: 560px) {
   .container {
